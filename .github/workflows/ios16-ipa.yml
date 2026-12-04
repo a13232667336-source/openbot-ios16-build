@@ -146,7 +146,7 @@ jobs:
           ls -lh OpenBot-ios16-unsigned.ipa
 
       - name: Upload artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: openbot-ios16-ipa
           path: ${{ runner.temp }}/pkg/OpenBot-ios16-unsigned.ipa
